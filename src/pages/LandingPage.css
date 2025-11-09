@@ -1,0 +1,34 @@
+.landing {
+    text-align: center;
+    background-color: #eaf9ea;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.company-name {
+    font-size: 3rem;
+    color: #2e7d32;
+}
+
+.company-desc {
+    font-size: 1.2rem;
+    margin: 10px;
+    color: #333;
+    width: 60%;
+}
+
+.get-started {
+    background-color: #2e7d32;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.get-started:hover {
+    background-color: #1b5e20;
+}
